@@ -1,101 +1,158 @@
-<h1 align="center">🧠 InsightX – AI-Powered ML Visualization Dashboard</h1>
+# 🧠 InsightX – AI-Powered Data Science & Machine Learning Dashboard
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Streamlit-Deployed-red?logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-yellow?logo=pandas" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-ML-brightgreen?logo=scikitlearn" />
-  <img src="https://img.shields.io/badge/License-MIT-purple" />
-</p>
+**An Interactive AI & Data Science Project | Python | Machine Learning | Data Analytics**
 
-<p align="center">
-  <b>An interactive data exploration + machine learning dashboard built with Streamlit.</b><br/>
-  Upload any dataset → Explore → Train ML models → Generate insights → Explain predictions → Export PDF reports.
-</p>
+InsightX is an interactive dashboard designed to make data analysis and machine learning easier. It allows users to upload datasets, explore data, visualize patterns, train machine learning models, and understand model predictions through an easy-to-use interface.
+
+This project is part of my learning journey and portfolio in **Artificial Intelligence, Data Science, and Machine Learning**.
 
 ---
 
-## 🔗 **Live Demo**
-👉 **Streamlit App:** *(https://lelixn-insightx.streamlit.app/)*  
+## 🚀 Project Overview
+
+InsightX brings multiple Data Science operations together in one dashboard.
+
+**Upload a dataset → Analyze data → Visualize insights → Train ML models → Explain predictions → Generate reports.**
+
+## ✨ Key Features
+
+### 📂 1. Dataset Upload & Preview
+- Upload CSV datasets.
+- Preview uploaded data.
+- Validate dataset structure.
+- Identify missing values.
+
+### 📊 2. Exploratory Data Analysis (EDA)
+- Summary statistics.
+- Missing-value analysis.
+- Correlation analysis.
+- Distribution plots.
+- Dataset insights.
+
+### 📈 3. Interactive Data Visualization
+- Interactive Plotly charts.
+- Scatter plots and bar charts.
+- Distribution visualizations.
+- Dynamic X-axis and Y-axis selection.
+
+### 🤖 4. Machine Learning
+- Data preprocessing.
+- Categorical feature encoding.
+- Train multiple ML models:
+  - Logistic Regression
+  - Random Forest
+  - K-Nearest Neighbors (KNN)
+- Compare model performance.
+- Identify the best-performing model.
+
+### 🔍 5. Model Explainability
+- SHAP-based feature importance.
+- SHAP summary plots.
+- Understand which features influence predictions.
+
+### 🧠 6. Automated Insights
+- Dataset observations.
+- Correlation insights.
+- Machine learning model results.
+
+### 📄 7. PDF Report Generation
+- Generate analysis reports.
+- Summarize dataset information.
+- Download reports for future reference.
 
 ---
-📸 UI Preview
 
-Below is an example of the InsightX interface while uploading and visualizing a dataset:
+## 🛠️ Technologies Used
 
-Upload → Validate → Preview → Explore → Generate ML Insights
-
-<img width="1844" height="877" alt="Screenshot 2025-12-01 230240" src="https://github.com/user-attachments/assets/00a3d872-04ab-40ef-a082-39df94915b6d" />
-
-
-# 🚀 Features
-
-### 🧩 **1. Dataset Upload**
-- Upload any CSV file
-- Auto preview & validation
-
-### 📊 **2. Automated EDA**
-- Summary statistics  
-- Correlation heatmaps  
-- Missing value detection  
-- Distribution plots  
-
-### 📈 **3. Interactive Visualizations**
-- Plotly-powered charts  
-- Select X/Y axes live  
-- Interactive scatter, bar, distributions  
-
-### 🤖 **4. ML Training Pipeline**
-- Clean preprocessing (categorical encoding, date parsing, duration cleaning)
-- Multiple ML models:
-  - Logistic Regression  
-  - Random Forest  
-  - KNN  
-- Auto model comparison table  
-- Saves best model
-
-### 🔍 **5. Explainability with SHAP**
-- Global feature importance  
-- SHAP summary plot  
-- Interpret why predictions happen
-
-### 🧠 **6. Auto Insights Generator**
-- Dataset insights  
-- Correlation observations  
-- Best model report  
-
-### 📄 **7. PDF Report Generator**
-- Auto-generated report summarizing dataset + ML results  
-- One-click download  
+| Technology | Purpose |
+|---|---|
+| Python | Programming |
+| Streamlit | Interactive dashboard |
+| Pandas | Data analysis |
+| NumPy | Numerical computing |
+| Scikit-learn | Machine Learning |
+| Plotly | Data visualization |
+| SHAP | Model explainability |
 
 ---
 
-# 🛠️ Installation & Local Run
+## 💻 Installation & Setup
 
-###  Clone the repository  
+### Step 1: Clone the repository
+
 ```bash
-git clone https://github.com/lelixn/InsightX.git
+git clone https://github.com/anshika2007g-cloud/InsightX.git
+```
+
+### Step 2: Open the project folder
+
+```bash
 cd InsightX
 ```
-Install dependencies
-```
+
+### Step 3: Install dependencies
+
+```bash
 pip install -r requirements.txt
 ```
-Run the Streamlit dashboard
-```
+
+### Step 4: Run the dashboard
+
+```bash
 python -m streamlit run streamlit_app/app.py
 ```
 
-☁️ Deployment (Streamlit Cloud)
-```
-Push code to GitHub
+The dashboard will open in your browser.
 
-Go to https://streamlit.io/cloud
-Create new app
-Repo: lelixn/InsightX
-Path: streamlit_app/app.py
-Deploy 🚀
-```
+---
 
-If you like this project, consider starring ⭐ the repo! <br>
-Made with ❤️ by Lelien Panda.
+## 🎯 Project Objectives
+
+- Develop practical knowledge of Data Science.
+- Understand Exploratory Data Analysis.
+- Learn Machine Learning workflows.
+- Explore AI-based data insights.
+- Understand model explainability.
+- Build practical AI and Data Science portfolio experience.
+
+---
+
+## 🔮 Future Improvements
+
+- Add more machine learning algorithms.
+- Integrate AI-powered natural language data analysis.
+- Add more advanced visualizations.
+- Improve dashboard UI and user experience.
+- Add deep learning capabilities.
+
+---
+
+## 👩‍💻 About Me
+
+**Anshika Gupta**
+
+Aspiring AI & Data Science learner interested in:
+
+- Artificial Intelligence
+- Data Science
+- Machine Learning
+- Python Programming
+- Data Analytics
+
+This project is part of my journey toward building practical skills and projects in AI and Data Science.
+
+---
+
+## 🙌 Original Project & Credits
+
+This project is based on the original **InsightX** repository by Lelien Panda.
+
+Original Repository: https://github.com/lelixn/InsightX
+
+Original Live Demo: https://lelixn-insightx.streamlit.app/
+
+All original work and contributions belong to their respective authors. My fork and any future modifications will be maintained separately.
+
+---
+
+⭐ **Exploring Data. Discovering Insights. Building Intelligence.**
