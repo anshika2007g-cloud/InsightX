@@ -147,8 +147,6 @@ This project is part of my journey toward building practical skills and projects
 
 This project is based on the original **InsightX** repository by Lelien Panda.
 
-Original Repository: https://github.com/lelixn/InsightX
-
 Original Live Demo: https://lelixn-insightx.streamlit.app/
 
 All original work and contributions belong to their respective authors. My fork and any future modifications will be maintained separately.
